@@ -3,10 +3,11 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0794F13130E3058000EA8510 /* Eagle in Frameworks */ = {isa = PBXBuildFile; productRef = 0794F13030E3058000EA8510 /* Eagle */; };
 		1E0064C827CEEA65006FF6E9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E0064C727CEEA65006FF6E9 /* AppDelegate.swift */; };
 		1E0064CC27CEEA65006FF6E9 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E0064CB27CEEA65006FF6E9 /* ViewController.swift */; };
 		1E0064CF27CEEA65006FF6E9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1E0064CD27CEEA65006FF6E9 /* Main.storyboard */; };
@@ -73,6 +74,7 @@
 				3414A5D62F845E88001F1FA6 /* Eagle in Frameworks */,
 				E173C8FE2CFE43C900A0903C /* Eagle in Frameworks */,
 				3414A5DC2F845ECF001F1FA6 /* Eagle in Frameworks */,
+				0794F13130E3058000EA8510 /* Eagle in Frameworks */,
 				3414A5E72F846076001F1FA6 /* Eagle in Frameworks */,
 				3414A5DE2F845EF8001F1FA6 /* Eagle in Frameworks */,
 				34CEA4832F7DAE2D00ABC219 /* Eagle in Frameworks */,
@@ -178,6 +180,9 @@
 			dependencies = (
 			);
 			name = EagleAppTest;
+			packageProductDependencies = (
+				0794F13030E3058000EA8510 /* Eagle */,
+			);
 			productName = EagleAppTest;
 			productReference = 1E0064C427CEEA65006FF6E9 /* EagleAppTest.app */;
 			productType = "com.apple.product-type.application";
@@ -251,7 +256,7 @@
 			);
 			mainGroup = 1E0064BB27CEEA65006FF6E9;
 			packageReferences = (
-				34C69F4D2FABE1F700EB0773 /* XCRemoteSwiftPackageReference "eagle" */,
+				0794F12F30E3058000EA8510 /* XCLocalSwiftPackageReference "../../../../eagle" */,
 			);
 			productRefGroup = 1E0064C527CEEA65006FF6E9 /* Products */;
 			projectDirPath = "";
@@ -670,6 +675,10 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
+		0794F12F30E3058000EA8510 /* XCLocalSwiftPackageReference "../../../../eagle" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../../eagle;
+		};
 		E173C8FB2CFE40F000A0903C /* XCLocalSwiftPackageReference "../../../../eagle" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../../../../eagle;
@@ -685,17 +694,13 @@
 				version = 3.0.0;
 			};
 		};
-		34C69F4D2FABE1F700EB0773 /* XCRemoteSwiftPackageReference "eagle" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Picovoice/eagle";
-			requirement = {
-				kind = exactVersion;
-				version = 3.0.1;
-			};
-		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		0794F13030E3058000EA8510 /* Eagle */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Eagle;
+		};
 		3414A5D52F845E88001F1FA6 /* Eagle */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Eagle;
