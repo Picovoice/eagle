@@ -23,7 +23,7 @@ android {
 
     defaultConfig {
         applicationId "ai.picovoice.eagledemo"
-        minSdkVersion 21
+        minSdkVersion 24
         targetSdkVersion defaultTargetSdkVersion
         versionCode 1
         versionName "1.0"
@@ -63,10 +63,10 @@ android {
 }
 
 dependencies {
-
     implementation 'androidx.appcompat:appcompat:1.4.2'
     implementation 'com.google.android.material:material:1.6.1'
     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
-    implementation 'ai.picovoice:eagle-android:3.0.2'
+    // implementation 'ai.picovoice:eagle-android:4.0.0'
+    implementation files('../../../../binding/android/Eagle/eagle/build/outputs/aar/eagle-release.aar')
     implementation 'ai.picovoice:android-voice-processor:1.0.2'
 }
