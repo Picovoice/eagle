@@ -104,10 +104,10 @@
   resolved "https://registry.yarnpkg.com/@humanwhocodes/retry/-/retry-0.4.2.tgz#1860473de7dfa1546767448f333db80cb0ff2161"
   integrity sha512-xeO57FpIu4p1Ri3Jq/EXq4ClRm86dVF2z/+kvFnyqVYRavTZmaFaUBbWCOuuTh0o/g7DSsk6kc2vrS4Vl5oPOQ==
 
-"@picovoice/eagle-web@3.0.1":
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/@picovoice/eagle-web/-/eagle-web-3.0.1.tgz#7ba40a5b9c2bb479eefa5774f9c14a41529f5db7"
-  integrity sha512-AAqBjoehHDLyi7+Aip/KfUcMdZtIZ8+sS3YyJoEMM9ugz5+n6QdsBtg/M+ZV1fMOqOUTVL8tKpbYzCicAkbAcA==
+"@picovoice/eagle-web@4.0.0":
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/@picovoice/eagle-web/-/eagle-web-4.0.0.tgz#ac6436191e96fa5b1211461b9dd46c45c83af635"
+  integrity sha512-BVCDeUc4aYJIw2hmseKxpY5OzH4KsQMAM6+dfQIW39HuxuuIPFOa2IWJ1JRbHVkOhOS1TSrTL7flc99hOUaWtg==
   dependencies:
     "@picovoice/web-utils" "=1.4.3"
 
