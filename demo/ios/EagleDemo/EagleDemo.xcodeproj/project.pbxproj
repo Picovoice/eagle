@@ -10,6 +10,8 @@
 		02447A8D26D94F75004A6CE9 /* EagleDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02447A8C26D94F75004A6CE9 /* EagleDemoApp.swift */; };
 		02447A8F26D94F75004A6CE9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02447A8E26D94F75004A6CE9 /* ContentView.swift */; };
 		02447A9126D94F7C004A6CE9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 02447A9026D94F7C004A6CE9 /* Assets.xcassets */; };
+		077B055E30E31B7500146626 /* Eagle in Frameworks */ = {isa = PBXBuildFile; productRef = 077B055D30E31B7500146626 /* Eagle */; };
+		0794F12E30E303D700EA8510 /* Eagle in Frameworks */ = {isa = PBXBuildFile; productRef = 0794F12D30E303D700EA8510 /* Eagle */; };
 		3414A5E42F845FBE001F1FA6 /* Eagle in Frameworks */ = {isa = PBXBuildFile; productRef = 3414A5E32F845FBE001F1FA6 /* Eagle */; };
 		3414A5EA2F84607C001F1FA6 /* Eagle in Frameworks */ = {isa = PBXBuildFile; productRef = 3414A5E92F84607C001F1FA6 /* Eagle */; };
 		34C69F502FABE31500EB0773 /* Eagle in Frameworks */ = {isa = PBXBuildFile; productRef = 34C69F4F2FABE31500EB0773 /* Eagle */; };
@@ -36,8 +38,10 @@
 				E1F352FB2D00E8E30069B0E6 /* Eagle in Frameworks */,
 				E19F4D252CF51CC40097F2C5 /* ios_voice_processor in Frameworks */,
 				3414A5EA2F84607C001F1FA6 /* Eagle in Frameworks */,
+				077B055E30E31B7500146626 /* Eagle in Frameworks */,
 				34C69F502FABE31500EB0773 /* Eagle in Frameworks */,
 				E19F4D222CF51CB20097F2C5 /* Eagle in Frameworks */,
+				0794F12E30E303D700EA8510 /* Eagle in Frameworks */,
 				3414A5E42F845FBE001F1FA6 /* Eagle in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -89,6 +93,10 @@
 			dependencies = (
 			);
 			name = EagleDemo;
+			packageProductDependencies = (
+				0794F12D30E303D700EA8510 /* Eagle */,
+				077B055D30E31B7500146626 /* Eagle */,
+			);
 			productName = EagleDemo;
 			productReference = 02447A8926D94F75004A6CE9 /* EagleDemo.app */;
 			productType = "com.apple.product-type.application";
@@ -118,7 +126,7 @@
 			mainGroup = 02447A8026D94F74004A6CE9;
 			packageReferences = (
 				E19F4D232CF51CC40097F2C5 /* XCRemoteSwiftPackageReference "ios-voice-processor" */,
-				34C69F4E2FABE31500EB0773 /* XCRemoteSwiftPackageReference "eagle" */,
+				077B055C30E31B7400146626 /* XCRemoteSwiftPackageReference "eagle" */,
 			);
 			productRefGroup = 02447A8A26D94F75004A6CE9 /* Products */;
 			projectDirPath = "";
@@ -338,6 +346,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		077B055C30E31B7400146626 /* XCRemoteSwiftPackageReference "eagle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/eagle";
+			requirement = {
+				kind = exactVersion;
+				version = 4.0.0;
+			};
+		};
 		3414A5E82F84607C001F1FA6 /* XCRemoteSwiftPackageReference "eagle" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Picovoice/eagle";
@@ -373,6 +389,15 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		077B055D30E31B7500146626 /* Eagle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 077B055C30E31B7400146626 /* XCRemoteSwiftPackageReference "eagle" */;
+			productName = Eagle;
+		};
+		0794F12D30E303D700EA8510 /* Eagle */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Eagle;
+		};
 		3414A5E32F845FBE001F1FA6 /* Eagle */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Eagle;

@@ -1,2 +1,2 @@
-pveagle==3.0.2
+pveagle==4.0.0
 pvrecorder==1.2.4

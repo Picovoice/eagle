@@ -27,7 +27,7 @@ with open(os.path.join(os.path.dirname(__file__), "requirements.txt"), "r") as f
 
 setuptools.setup(
     name="pveagledemo",
-    version="3.0.2",
+    version="4.0.0",
     author="Picovoice",
     author_email="hello@picovoice.ai",
     description="Eagle Speaker Recognition Engine demos",
@@ -51,6 +51,6 @@ setuptools.setup(
             "eagle_demo_mic=pveagledemo.eagle_demo_mic:main",
         ],
     ),
-    python_requires=">=3.9",
+    python_requires=">=3.10",
     keywords="Speaker Recognition, Speaker Identification, Voice Recognition, Voice Identification",
 )
